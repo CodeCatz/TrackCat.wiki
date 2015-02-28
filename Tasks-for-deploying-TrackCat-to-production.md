@@ -2,7 +2,7 @@ Draft by Anuschka
 #The list includes tasks for deploying TrackCat to the web:
 - Decide which issues from github we want to promote in the first release and mark the remaining ones for release 2 
 - Determine a freeze date for PRs
-- Test TrackCat for possible bugs
+- Test test test TrackCat for possible bugs
 - Prepare TrackCat for deploying (http://www.djangobook.com/en/2.0/chapter12.html)
 - Find out where are we deploying it (spare Apache server with Python support?)
 - Deploy application and database

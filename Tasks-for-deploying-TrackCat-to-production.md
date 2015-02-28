@@ -1,5 +1,19 @@
-The list includes tasks for deploying TrackCat to the web:
+Draft by Anuschka
+#The list includes tasks for deploying TrackCat to the web:
+- Decide which issues from github we want to promote in the first release and mark the remaining ones for release 2 
+- Determine a freeze date for PRs
+- Test TrackCat for possible bugs
+- Prepare TrackCat for deploying (http://www.djangobook.com/en/2.0/chapter12.html)
+- Find out where are we deploying it (spare Apache server with Python support?)
+- Deploy application and database
+- Register domain name (TrackCat.com is taken but TrackCatz.com is still available) -> 10USD/year
+- Change DNS 
+- Test some more
 
+
+
+***
+by Mojcas
 # Adding UserProfile automatically, but not displaying on member page, permissions of users to add project, task need to be granted:
 - Limited logged in user with NEW KITTEN activity status to not to be displayed on CodeCatz members page, but still can edit own user profile to set first name, last name, picture, bio...
 - Removed activity status from the user profile update form; only Django admin can change activity status

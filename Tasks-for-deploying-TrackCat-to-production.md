@@ -1,1 +1,2 @@
 The list includes tasks for deploying TrackCat to the web:
+- Limit logged in user with some activity status (suggesting NEW KITTEN) to not to be able to add new project or task; only MENTOR and ACTIVE CAT can do this 

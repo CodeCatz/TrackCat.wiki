@@ -22,3 +22,4 @@ Livia
 (https://github.com/CodeCatz/TrackCat/issues/239)
 - [Fix the div structure of the Events and Members page to be the same as the other pages]
 (https://github.com/CodeCatz/TrackCat/issues/240)
+- [Fill in gallery with some content]

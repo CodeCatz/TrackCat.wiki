@@ -11,8 +11,6 @@ Draft by Anuschka
 - Test some more
 - Celebrate
 
-
-
 ***
 by Mojcas
 # Adding UserProfile automatically, but not displaying on member page, permissions of users to add project, task need to be granted:
@@ -21,3 +19,13 @@ by Mojcas
 - Added checkes for permissions of the user; only Django admin can set permissions for user
 - Later: we could set permissions automatically, when activity status changes
 - Check PR: https://github.com/CodeCatz/TrackCat/pull/221
+
+***
+Livia
+# Finish the Issues: 
+
+- [201 Add to the project detail page a list of tasks for that project](https://github.com/CodeCatz/TrackCat/issues/201)
+- [Add a delete functionality to the Tasks]
+(https://github.com/CodeCatz/TrackCat/issues/200)
+- [239 Add to the project detail page a list of members on the project]
+(https://github.com/CodeCatz/TrackCat/issues/239)

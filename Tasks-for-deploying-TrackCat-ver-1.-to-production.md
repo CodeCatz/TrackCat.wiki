@@ -29,3 +29,5 @@ Livia
 (https://github.com/CodeCatz/TrackCat/issues/200)
 - [239 Add to the project detail page a list of members on the project]
 (https://github.com/CodeCatz/TrackCat/issues/239)
+- [Fix the div structure of the Events and Members page to be the same as the other pages]
+(https://github.com/CodeCatz/TrackCat/issues/240)

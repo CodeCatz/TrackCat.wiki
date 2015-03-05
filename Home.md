@@ -5,3 +5,6 @@ Pages:
 
 [Remaining issues]
 (https://github.com/CodeCatz/TrackCat/wiki/Remaining-issues)
+
+[Help & Links]
+(https://github.com/CodeCatz/TrackCat/wiki/Help-&-Links)

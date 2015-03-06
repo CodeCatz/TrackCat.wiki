@@ -14,6 +14,6 @@ By livike, mojcas
 - [Add/edit event] - ENHANCEMENT (FUTURE)
 - [Zoom members pictures on hover/click design] - ENHANCEMENT (FUTURE) 
 
-- [261 Edit your task](https://github.com/CodeCatz/TrackCat/issues/261) - BUG (Help wanted)
-- [260 Project detail](https://github.com/CodeCatz/TrackCat/issues/260) - BUG (Help wanted)
-- [257 Task](https://github.com/CodeCatz/TrackCat/issues/257) - BUG (Help wanted)
+- [261 Edit your task](https://github.com/CodeCatz/TrackCat/issues/261) - DONE
+- [260 Project detail](https://github.com/CodeCatz/TrackCat/issues/260) - DONE
+- [257 Task](https://github.com/CodeCatz/TrackCat/issues/257) - DONE

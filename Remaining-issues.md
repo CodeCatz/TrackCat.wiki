@@ -1,5 +1,8 @@
 By livike, mojcas
 
+Help wanted
+(https://github.com/CodeCatz/TrackCat/labels/help%20wanted)
+-----
 - [201 Add to the project detail page a list of tasks for that project](https://github.com/CodeCatz/TrackCat/issues/201) - DONE
 - [Add a delete functionality to the Tasks]
 (https://github.com/CodeCatz/TrackCat/issues/200) - DONE

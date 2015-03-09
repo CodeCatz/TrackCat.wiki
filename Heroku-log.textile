@@ -1,0 +1,101 @@
+2015-03-09T13:23:50.883960+00:00 app[web.1]:     return self.load_wsgiapp()
+2015-03-09T13:23:50.883967+00:00 app[web.1]: ImportError: No module named trackcat.wsgi
+2015-03-09T13:23:50.883970+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 507, in spawn_worker
+2015-03-09T13:23:50.883972+00:00 app[web.1]:     worker.init_process()
+2015-03-09T13:23:50.883974+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/workers/base.py", line 118, in init_process
+2015-03-09T13:23:50.883976+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/base.py", line 67, in wsgi
+2015-03-09T13:23:50.883983+00:00 app[web.1]:     return util.import_app(self.app_uri)
+2015-03-09T13:23:50.883985+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/util.py", line 355, in import_app
+2015-03-09T13:23:50.883979+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/wsgiapp.py", line 65, in load
+2015-03-09T13:23:50.883982+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/wsgiapp.py", line 52, in load_wsgiapp
+2015-03-09T13:23:50.883980+00:00 app[web.1]:     return self.load_wsgiapp()
+2015-03-09T13:23:50.883975+00:00 app[web.1]:     self.wsgi = self.app.wsgi()
+2015-03-09T13:23:50.883978+00:00 app[web.1]:     self.callable = self.load()
+2015-03-09T13:23:50.919629+00:00 app[web.1]:     WSGIApplication("%(prog)s [OPTIONS] [APP_MODULE]").run()
+2015-03-09T13:23:50.919550+00:00 app[web.1]:     sys.exit(run())
+2015-03-09T13:23:50.919584+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/wsgiapp.py", line 74, in run
+2015-03-09T13:23:50.883986+00:00 app[web.1]:     __import__(module)
+2015-03-09T13:23:50.883987+00:00 app[web.1]: ImportError: No module named trackcat.wsgi
+2015-03-09T13:23:50.884074+00:00 app[web.1]: [2015-03-09 13:23:50 +0000] [9] [INFO] Worker exiting (pid: 9)
+2015-03-09T13:23:50.919522+00:00 app[web.1]: Traceback (most recent call last):
+2015-03-09T13:23:50.919527+00:00 app[web.1]:   File "/app/.heroku/python/bin/gunicorn", line 11, in <module>
+2015-03-09T13:23:50.919755+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/base.py", line 72, in run
+2015-03-09T13:23:50.919794+00:00 app[web.1]:     Arbiter(self).run()
+2015-03-09T13:23:50.919819+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 174, in run
+2015-03-09T13:23:50.919873+00:00 app[web.1]:     self.manage_workers()
+2015-03-09T13:23:50.920012+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 541, in spawn_workers
+2015-03-09T13:23:50.920130+00:00 app[web.1]:     time.sleep(0.1 * random.random())
+2015-03-09T13:23:50.920135+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 214, in handle_chld
+2015-03-09T13:23:50.919900+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 477, in manage_workers
+2015-03-09T13:23:50.920194+00:00 app[web.1]:     self.reap_workers()
+2015-03-09T13:23:50.919992+00:00 app[web.1]:     self.spawn_workers()
+2015-03-09T13:23:50.920216+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 459, in reap_workers
+2015-03-09T13:23:50.920316+00:00 app[web.1]:     raise HaltServer(reason, self.WORKER_BOOT_ERROR)
+2015-03-09T13:23:50.920433+00:00 app[web.1]: gunicorn.errors.HaltServer: <HaltServer 'Worker failed to boot.' 3>
+2015-03-09T13:23:50.919672+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/base.py", line 189, in run
+2015-03-09T13:23:50.919729+00:00 app[web.1]:     super(Application, self).run()
+2015-03-09T13:23:52.117176+00:00 heroku[web.1]: Process exited with status 1
+2015-03-09T13:23:52.128228+00:00 heroku[web.1]: State changed from starting to crashed
+2015-03-09T13:23:53.495264+00:00 heroku[router]: at=error code=H10 desc="App crashed" method=GET path="/" host=trackcat.herokuapp.com request_id=0d36a5aa-08c2-48d6-942f-e38e535c82ca fwd="95.176.184.207" dyno= connect= service= status=503 bytes=
+2015-03-09T13:34:05.262687+00:00 heroku[api]: Deploy 18d5aad by sustic@gmail.com
+2015-03-09T13:34:05.262687+00:00 heroku[api]: Release v7 created by sustic@gmail.com
+2015-03-09T13:34:05.814722+00:00 heroku[web.1]: State changed from crashed to starting
+2015-03-09T13:34:10.218062+00:00 heroku[web.1]: Starting process with command `gunicorn web.wsgi`
+2015-03-09T13:34:12.044893+00:00 app[web.1]: [2015-03-09 13:34:12 +0000] [3] [INFO] Listening at: http://0.0.0.0:59203 (3)
+2015-03-09T13:34:12.052630+00:00 app[web.1]: [2015-03-09 13:34:12 +0000] [9] [INFO] Booting worker with pid: 9
+2015-03-09T13:34:12.044981+00:00 app[web.1]: [2015-03-09 13:34:12 +0000] [3] [INFO] Using worker: sync
+2015-03-09T13:34:12.057027+00:00 app[web.1]: Traceback (most recent call last):
+2015-03-09T13:34:12.057022+00:00 app[web.1]: [2015-03-09 13:34:12 +0000] [9] [ERROR] Exception in worker process:
+2015-03-09T13:34:12.057033+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/workers/base.py", line 118, in init_process
+2015-03-09T13:34:12.057029+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 507, in spawn_worker
+2015-03-09T13:34:12.057031+00:00 app[web.1]:     worker.init_process()
+2015-03-09T13:34:12.044204+00:00 app[web.1]: [2015-03-09 13:34:12 +0000] [3] [INFO] Starting gunicorn 19.3.0
+2015-03-09T13:34:12.057034+00:00 app[web.1]:     self.wsgi = self.app.wsgi()
+2015-03-09T13:34:12.057036+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/base.py", line 67, in wsgi
+2015-03-09T13:34:12.057045+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/util.py", line 355, in import_app
+2015-03-09T13:34:12.057038+00:00 app[web.1]:     self.callable = self.load()
+2015-03-09T13:34:12.057039+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/wsgiapp.py", line 65, in load
+2015-03-09T13:34:12.057041+00:00 app[web.1]:     return self.load_wsgiapp()
+2015-03-09T13:34:12.057042+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/wsgiapp.py", line 52, in load_wsgiapp
+2015-03-09T13:34:12.057052+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 507, in spawn_worker
+2015-03-09T13:34:12.057043+00:00 app[web.1]:     return util.import_app(self.app_uri)
+2015-03-09T13:34:12.057046+00:00 app[web.1]:     __import__(module)
+2015-03-09T13:34:12.057054+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/workers/base.py", line 118, in init_process
+2015-03-09T13:34:12.057060+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/wsgiapp.py", line 65, in load
+2015-03-09T13:34:12.057063+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/wsgiapp.py", line 52, in load_wsgiapp
+2015-03-09T13:34:12.057053+00:00 app[web.1]:     worker.init_process()
+2015-03-09T13:34:12.057048+00:00 app[web.1]: ImportError: No module named wsgi
+2015-03-09T13:34:12.084141+00:00 app[web.1]: Traceback (most recent call last):
+2015-03-09T13:34:12.057059+00:00 app[web.1]:     self.callable = self.load()
+2015-03-09T13:34:12.057061+00:00 app[web.1]:     return self.load_wsgiapp()
+2015-03-09T13:34:12.057050+00:00 app[web.1]: Traceback (most recent call last):
+2015-03-09T13:34:12.057057+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/base.py", line 67, in wsgi
+2015-03-09T13:34:12.084279+00:00 app[web.1]:     WSGIApplication("%(prog)s [OPTIONS] [APP_MODULE]").run()
+2015-03-09T13:34:12.057067+00:00 app[web.1]:     __import__(module)
+2015-03-09T13:34:12.057069+00:00 app[web.1]: ImportError: No module named wsgi
+2015-03-09T13:34:12.057056+00:00 app[web.1]:     self.wsgi = self.app.wsgi()
+2015-03-09T13:34:12.084356+00:00 app[web.1]:     super(Application, self).run()
+2015-03-09T13:34:12.084302+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/base.py", line 189, in run
+2015-03-09T13:34:12.057064+00:00 app[web.1]:     return util.import_app(self.app_uri)
+2015-03-09T13:34:12.057113+00:00 app[web.1]: [2015-03-09 13:34:12 +0000] [9] [INFO] Worker exiting (pid: 9)
+2015-03-09T13:34:12.084600+00:00 app[web.1]:     self.spawn_workers()
+2015-03-09T13:34:12.084150+00:00 app[web.1]:   File "/app/.heroku/python/bin/gunicorn", line 11, in <module>
+2015-03-09T13:34:12.084994+00:00 app[web.1]: gunicorn.errors.HaltServer: <HaltServer 'Worker failed to boot.' 3>
+2015-03-09T13:34:12.057066+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/util.py", line 355, in import_app
+2015-03-09T13:34:12.084236+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/wsgiapp.py", line 74, in run
+2015-03-09T13:34:12.084415+00:00 app[web.1]:     Arbiter(self).run()
+2015-03-09T13:34:12.084490+00:00 app[web.1]:     self.manage_workers()
+2015-03-09T13:34:12.084438+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 174, in run
+2015-03-09T13:34:12.084903+00:00 app[web.1]:     raise HaltServer(reason, self.WORKER_BOOT_ERROR)
+2015-03-09T13:34:12.084743+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 214, in handle_chld
+2015-03-09T13:34:12.084624+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 541, in spawn_workers
+2015-03-09T13:34:12.084379+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/app/base.py", line 72, in run
+2015-03-09T13:34:12.084204+00:00 app[web.1]:     sys.exit(run())
+2015-03-09T13:34:12.084819+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 459, in reap_workers
+2015-03-09T13:34:12.084796+00:00 app[web.1]:     self.reap_workers()
+2015-03-09T13:34:12.084512+00:00 app[web.1]:   File "/app/.heroku/python/lib/python2.7/site-packages/gunicorn/arbiter.py", line 477, in manage_workers
+2015-03-09T13:34:12.084720+00:00 app[web.1]:     time.sleep(0.1 * random.random())
+2015-03-09T13:34:12.784945+00:00 heroku[web.1]: Process exited with status 1
+2015-03-09T13:34:12.794181+00:00 heroku[web.1]: State changed from starting to crashed
+2015-03-09T13:34:23.736812+00:00 heroku[router]: at=error code=H10 desc="App crashed" method=GET path="/" host=trackcat.herokuapp.com request_id=972938cf-b936-40b5-8d97-2053595a8f83 fwd="95.176.184.207" dyno= connect= service= status=503 bytes=
+2015-03-09T13:34:26.042108+00:00 heroku[router]: at=error code=H10 desc="App crashed" method=GET path="/" host=trackcat.herokuapp.com request_id=db87c1e0-0417-45e9-8b04-55fc094382a4 fwd="95.176.184.207" dyno= connect= service= status=503 bytes=

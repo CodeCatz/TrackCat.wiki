@@ -16,7 +16,7 @@
     psycopg2==2.5.4
 
 # Procfile
-    web: gunicorn web.wsgi
+    web: gunicorn mysite.wsgi
 
 # runtime.txt
     python-2.7.6
@@ -61,6 +61,8 @@
 (added at the end of the file)
     from whitenoise.django import DjangoWhiteNoise
     application = DjangoWhiteNoise(application)
+    import django.core.handlers.wsgi  
+    application = django.core.handlers.wsgi.WSGIHandler()
 
 # .gitignore
 

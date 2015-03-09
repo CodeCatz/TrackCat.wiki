@@ -69,6 +69,7 @@
 # wsgi.py
 
 (added at the end of the file)
+
     from whitenoise.django import DjangoWhiteNoise
     application = DjangoWhiteNoise(application)
     import django.core.handlers.wsgi  
@@ -77,10 +78,12 @@
 # .gitignore
 
 (added at the end of the file)
+
     env
     db.sqlite3
 
 # In virtual environment:
+
     git config user.name "TrackCat"
     git config user.email "trackcatz@gmail.com"
     git add -A .

@@ -93,3 +93,5 @@
     heroku ps:scale web=1
     heroku open
 
+    heroku run python manage.py migrate
+    heroku run python manage.py createsuperuser

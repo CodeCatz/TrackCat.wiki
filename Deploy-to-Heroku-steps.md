@@ -16,7 +16,7 @@
     psycopg2==2.5.4
 
 # Procfile
-    web: gunicorn trackcat.wsgi
+    web: gunicorn web.wsgi
 
 # runtime.txt
     python-2.7.6

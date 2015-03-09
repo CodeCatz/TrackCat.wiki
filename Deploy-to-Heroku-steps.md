@@ -56,9 +56,9 @@
     
     STATIC_ROOT = 'staticfiles'
     
-   DEBUG = False
+    DEBUG = False
 
-# urls.py`
+# urls.py
 (added at the end of the file)
 
     if not settings.DEBUG:

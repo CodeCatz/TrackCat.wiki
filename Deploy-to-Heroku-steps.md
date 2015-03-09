@@ -69,12 +69,12 @@
     db.sqlite3
 
 # In virtual environment:
-git config user.name "TrackCat"
-git config user.email "trackcatz@gmail.com"
-git add -A .
-git commit -m "TrackCat app"
-heroku create trackcat
-git push heroku master
-heroku ps:scale web=1
-heroku open
+    git config user.name "TrackCat"
+    git config user.email "trackcatz@gmail.com"
+    git add -A .
+    git commit -m "TrackCat app"
+    heroku create trackcat
+    git push heroku master
+    heroku ps:scale web=1
+    heroku open
 

@@ -46,6 +46,7 @@
 # settings.py
 
 (added at the end of the file)
+    
     import dj_database_url
     DATABASES['default'] =  dj_database_url.config()
     
@@ -53,11 +54,11 @@
     
     ALLOWED_HOSTS = ['*']
     
-    STATIC_ROOT = 'static'
+    STATIC_ROOT = 'staticfiles'
     
    DEBUG = False
 
-# urls.py
+# urls.py`
 (added at the end of the file)
 
     if not settings.DEBUG:

@@ -1,7 +1,7 @@
 S3 Amazon configuration
 Konzola na Amazon S3: https://console.aws.amazon.com/s3/home?region=us-west-2
 
-
+navodila:
 http://www.caktusgroup.com/blog/2014/11/10/Using-Amazon-S3-to-store-your-Django-sites-static-and-media-files/
 
 ✳ Create a bucket 

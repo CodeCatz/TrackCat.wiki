@@ -17,7 +17,7 @@ Secret Access Key: XXXXXXXXXXXXX
 ✳ Get the new user's ARN (Amazon Resource Name) by going to the user's Summary tab. It'll look like this:  arn:aws:iam::452326330757:user/trackcat
 ✳ Go to the bucket properties in the S3 management console.
 ✳ Add a bucket policy that looks like this, but change "BUCKET-NAME" to the bucket name, and "USER-ARN" to your new user's ARN. The first statement makes the contents publicly readable (so you can serve the files on the web), and the second grants full access to the bucket and its contents to the specified user::
-{
+<pre><code>{
     "Statement": [
         {
             "Sid": "PublicReadForGetBucketObjects",
@@ -46,17 +46,17 @@ Secret Access Key: XXXXXXXXXXXXX
             }
         }
     ]
-}
+}</code></pre>
 
 Go to your S3 bucket properties, and under "Permissions", click on "Add CORS Configuration". Paste this in:
-   <CORSConfiguration>
+  <pre><code> <CORSConfiguration>
         <CORSRule>
             <AllowedOrigin>*</AllowedOrigin>
             <AllowedMethod>GET</AllowedMethod>
             <MaxAgeSeconds>3000</MaxAgeSeconds>
             <AllowedHeader>Authorization</AllowedHeader>
         </CORSRule>
-    </CORSConfiguration>
+    </CORSConfiguration></code></pre>
 
 
 
@@ -65,7 +65,8 @@ requirements.txt
 
 settings.py
 Add 'storages' to INSTALLED_APPS:
-   INSTALLED_APPS = (
+<pre><code> 
+  INSTALLED_APPS = (
           ...,
           'storages',
      )
@@ -84,7 +85,7 @@ AWS_S3_CUSTOM_DOMAIN = '%s.s3.amazonaws.com' % AWS_STORAGE_BUCKET_NAME
 MEDIA_URL = "https://%s/" % AWS_S3_CUSTOM_DOMAIN
 DEFAULT_FILE_STORAGE = 'storages.backends.s3boto.S3BotoStorage'
 ################## END OF AMAZON S3 CONFIGURATION
-
+</code></pre>
 
 commented perviously defined media_url definition
 
